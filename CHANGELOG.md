@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Announce the same connection status on the header's account button as in its panel, and read that status first when the panel opens from the keyboard.
 - My Jetpack: Don't install a product's plugin when plugin installs are turned off or the user can't install plugins.
 - My Jetpack: Explain why a Jetpack Pro license can't be activated on a site.
+- My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Keep the "Scan found threats" notice and the Protect card warning when refreshing the Scan status fails.
 - My Jetpack: Match the Protect card's threat counts to the Protect page after the site fixes a threat, before the next scan.

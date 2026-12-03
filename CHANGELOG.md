@@ -34,10 +34,12 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Keep the "Scan found threats" notice and the Protect card warning when refreshing the Scan status fails.
+- My Jetpack: Keep the purchase buttons in line on the Protect upgrade page when prices cannot be loaded.
 - My Jetpack: Match the Protect card's threat counts to the Protect page after the site fixes a threat, before the next scan.
 - My Jetpack: Show the manual-install notice and disable the install buttons on product pricing pages when the site cannot install plugins.
 - My Jetpack: Show the same threat count on the Protect card as the Protect page, one per vulnerable plugin or theme.
 - My Jetpack: Stop counting threats the site has fixed since the last scan in the "Scan found threats" notice and the Protect card, so they turn from an error to a warning once the critical ones are fixed, and go away once all are.
+- Pricing table: Line up the last feature row's name with its values.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - Safe Mode: Show the WordPress.com address correctly instead of reversed after Safe Mode checks the connection again.

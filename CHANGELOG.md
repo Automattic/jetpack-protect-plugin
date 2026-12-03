@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
+
 ### Changed
 - Clarify the advice for a vulnerability whose report names no fixed version, and suggest contacting the developer about a suspected false positive.
 - Dashboard: Switch between My Jetpack and the Protect dashboard without a page load.

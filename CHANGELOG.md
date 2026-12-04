@@ -38,6 +38,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Fix the Learn more, Manage and Connect buttons on recommendation cards, which did nothing.
 - My Jetpack: Give each purchase page a heading for screen readers.
+- My Jetpack: Give the connection screen a heading for screen readers.
 - My Jetpack: Keep the "Scan found threats" notice and the Protect card warning when refreshing the Scan status fails.
 - My Jetpack: Keep the purchase buttons in line on the Protect upgrade page when prices cannot be loaded.
 - My Jetpack: Match the Protect card's threat counts to the Protect page after the site fixes a threat, before the next scan.

@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Clarify the advice for a vulnerability whose report names no fixed version, and suggest contacting the developer about a suspected false positive.
+- Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Dashboard: Switch between My Jetpack and the Protect dashboard without a page load.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.

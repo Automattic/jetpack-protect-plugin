@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Clarify the advice for a vulnerability whose report names no fixed version, and suggest contacting the developer about a suspected false positive.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
+- Dashboard: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - Dashboard: Switch between My Jetpack and the Protect dashboard without a page load.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
@@ -30,6 +31,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Connection: Show clearer messages when the connect request to your site fails, for example because its REST API is disabled or a PHP error broke the response.
 - Dashboard: Center notifications at the bottom of the screen over the page content, not under the admin menu edge.
+- Dashboard: Stop counting plugins and themes installed since the last free daily check as checked.
 - Fix the daily vulnerability check switch so it shows the correct state and saves changes.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Hide the "Use license key" link where it can't be used, such as in Offline Mode.

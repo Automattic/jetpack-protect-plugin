@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 - Update the plugin description, FAQ and screenshots to cover the new dashboard and downtime monitoring.
 
 ### Fixed
+- Activity Log: Fix a loop that could flood the database with writes when the Activity Log is first switched on.
 - Connection: Keep a Safe Mode screen left open, for example in another tab, from disconnecting a site that is no longer in Safe Mode.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.

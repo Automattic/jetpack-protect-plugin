@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## 7.1.0-alpha - unreleased
+## 8.0.0-alpha - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - Dashboard: Switch between My Jetpack and the Protect dashboard without a page load.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
 - My Jetpack: Remove the Features link from the footer, since the header already links to it.
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.

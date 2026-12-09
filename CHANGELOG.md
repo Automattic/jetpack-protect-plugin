@@ -13,11 +13,14 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 
 ### Changed
+- Account Protection: Run login checks after a correct verification code, and explain when one of them stops the login.
+- Brute force protection: Use each network's main site's allow list for logins on every site in a multisite network.
 - Clarify the advice for a vulnerability whose report names no fixed version, and suggest contacting the developer about a suspected false positive.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Dashboard: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - Dashboard: Switch between My Jetpack and the Protect dashboard without a page load.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
+- Firewall: Use the main site's firewall settings for the firewall files a multisite network shares.
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
 - My Jetpack: Remove the Features link from the footer, since the header already links to it.
@@ -36,6 +39,8 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Show clearer messages when the connect request to your site fails, for example because its REST API is disabled or a PHP error broke the response.
 - Dashboard: Center notifications at the bottom of the screen over the page content, not under the admin menu edge.
 - Dashboard: Stop counting plugins and themes installed since the last free daily check as checked.
+- Firewall: Match IPv4-mapped IPv6 addresses to IPv4 entries in the allow and block lists, and check them when saving the block list.
+- Firewall and Login protection: Match IP addresses only against IP ranges of the same IP version.
 - Fix the daily vulnerability check switch so it shows the correct state and saves changes.
 - Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Hide the "Use license key" link where it can't be used, such as in Offline Mode.

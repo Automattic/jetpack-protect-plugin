@@ -139,15 +139,15 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-plugins-installer/src/class-automatic-install-skin.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager_Impl' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager-impl.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Throw_On_Errors' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-throw-on-errors.php'
 	),
 	'Automattic\\Jetpack\\Boost_Core\\Contracts\\Boost_API_Client' => array(

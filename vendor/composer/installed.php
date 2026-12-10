@@ -65,9 +65,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-backup-helper-script-manager' => array(
-            'pretty_version' => '0.4.3-alpha.1796919250',
-            'version' => '0.4.3.0-alpha1796919250',
-            'reference' => '4762c2628a88a4643e3c75b677502019a8065e1c',
+            'pretty_version' => '0.4.3',
+            'version' => '0.4.3.0',
+            'reference' => 'd8378602e70b15275e90bd75ac0f36f3124a11ac',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup-helper-script-manager',
             'aliases' => array(),
@@ -319,7 +319,7 @@
         'automattic/jetpack-transport-helper' => array(
             'pretty_version' => '0.4.2-alpha.1796919250',
             'version' => '0.4.2.0-alpha1796919250',
-            'reference' => 'c8ad2dc070696f06b618669b220cbd44de3026ab',
+            'reference' => 'a2ddfd3ca1b78cd969a936a283ccad58f2bd8f87',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-transport-helper',
             'aliases' => array(),

@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
 - Firewall: Use the main site's firewall settings for the firewall files a multisite network shares.
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
+- Monitor: Return to the Protect dashboard after connecting a WordPress.com account from the Downtime monitoring card.
 - My Jetpack: Call the header's connection panel and its button "Jetpack Connection", without repeating it in the button's name during a connection error.
 - My Jetpack: Remove the Features link from the footer, since the header already links to it.
 - My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.

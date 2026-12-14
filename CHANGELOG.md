@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
+- Update package dependencies.
 
 ### Fixed
 - Pricing table: Line up the purchase button with the free plan's button on Protect's own pricing page when prices cannot be loaded.

@@ -22,7 +22,7 @@
 		"automattic/jetpack-status": "^7.1.4-alpha",
 		"automattic/jetpack-protect": "^0.7.6-alpha",
 		"automattic/jetpack-protect-status": "^0.11.4-alpha",
-		"automattic/jetpack-account-protection": "^0.4.6"
+		"automattic/jetpack-account-protection": "^0.4.7-alpha"
 	},
 	"require-dev": {
 		"yoast/phpunit-polyfills": "^4.0.0",

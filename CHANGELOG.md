@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- My Jetpack: Show Jetpack Pro alongside Scan in the pricing table and keep the "Popular upgrade" label readable.
 - Pricing table: Line up the purchase button with the free plan's button on Protect's own pricing page when prices cannot be loaded.
 
 ## 8.0.0 - 2026-12-10

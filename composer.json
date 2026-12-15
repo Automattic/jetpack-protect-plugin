@@ -17,7 +17,7 @@
 		"automattic/jetpack-plugins-installer": "^0.6.2",
 		"automattic/jetpack-sync": "^5.9.0-alpha",
 		"automattic/jetpack-transport-helper": "^0.4.2",
-		"automattic/jetpack-plans": "^0.16.2",
+		"automattic/jetpack-plans": "^0.17.0-alpha",
 		"automattic/jetpack-waf": "^0.33.1-alpha",
 		"automattic/jetpack-status": "^7.1.4-alpha",
 		"automattic/jetpack-protect": "^0.7.6-alpha",

@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Account Protection: Fix the login verification page not being found when the WordPress Address and Site Address are different.
+- My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 - My Jetpack: Show Jetpack Pro alongside Scan in the pricing table and keep the "Popular upgrade" label readable.
 - Pricing table: Line up the purchase button with the free plan's button on Protect's own pricing page when prices cannot be loaded.
 

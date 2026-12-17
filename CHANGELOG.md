@@ -9,10 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Security
+- Firewall: Harden handling of automatic rules.
+
 ### Added
 - Add abilities that let AI agents check scan results, list threats, start a scan, and ignore or unignore threats.
 
 ### Changed
+- Account Protection: After a correct verification code, ask the user to log in again.
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - My Jetpack: Compare free and paid Social features alongside Jetpack Pro when available.
@@ -20,7 +24,10 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Account Protection: Fix the login verification page not being found when the WordPress Address and Site Address are different.
+- Connection: Improve the security of requests to WordPress.com.
 - Firewall: Create the block log table with the site's database charset and collation.
+- Firewall: Improve how the log of blocked requests is stored, and remove the log file left by earlier versions.
+- Login protection: Tighten how saved login attempts are handled after a block.
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 - My Jetpack: Show Jetpack Pro alongside Scan in the pricing table and keep the "Popular upgrade" label readable.
 - Pricing: Fix discounts that appeared one percentage point too low and show the correct introductory offer period.

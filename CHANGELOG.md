@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Firewall: Create the block log table with the site's database charset and collation.
 - My Jetpack: Show an error with a Reload button when the Overview can't load the site's features.
 - My Jetpack: Show Jetpack Pro alongside Scan in the pricing table and keep the "Popular upgrade" label readable.
+- Pricing: Fix discounts that appeared one percentage point too low and show the correct introductory offer period.
 - Pricing table: Line up the purchase button with the free plan's button on Protect's own pricing page when prices cannot be loaded.
 - Show a threat as fixed in the report opened from an alert email, instead of as no longer detected.
 

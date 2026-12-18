@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Add abilities that let AI agents check and change the firewall settings, including the IP allow and block lists.
 
 ### Changed
+- Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 
 ## 8.1.0 - 2026-12-17

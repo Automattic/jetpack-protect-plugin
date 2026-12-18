@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## 8.2.0-alpha - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Added
+- Add abilities that let AI agents check and change the firewall settings, including the IP allow and block lists.
+
 ## 8.1.0 - 2026-12-17
 ### Security
 - Firewall: Harden handling of automatic rules. [#56328]

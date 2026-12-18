@@ -179,6 +179,7 @@ return array(
     'Automattic\\Jetpack\\Paths' => $baseDir . '/jetpack_vendor/automattic/jetpack-status/src/class-paths.php',
     'Automattic\\Jetpack\\Plans' => $vendorDir . '/automattic/jetpack-plans/src/class-plans.php',
     'Automattic\\Jetpack\\Plugins_Installer' => $baseDir . '/jetpack_vendor/automattic/jetpack-plugins-installer/src/class-plugins-installer.php',
+    'Automattic\\Jetpack\\Protect\\Abilities\\Firewall_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/abilities/class-firewall-abilities.php',
     'Automattic\\Jetpack\\Protect\\Abilities\\Protect_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/abilities/class-protect-abilities.php',
     'Automattic\\Jetpack\\Protect\\Credentials' => $baseDir . '/src/class-credentials.php',
     'Automattic\\Jetpack\\Protect\\Dashboard' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/class-dashboard.php',

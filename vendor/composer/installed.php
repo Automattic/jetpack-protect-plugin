@@ -245,9 +245,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-protect' => array(
-            'pretty_version' => '0.9.1-alpha.1797906895',
-            'version' => '0.9.1.0-alpha1797906895',
-            'reference' => 'b28c2a7b7c49bc0e99a0ea7605d082471a21f0f4',
+            'pretty_version' => '0.9.1-alpha.1797975558',
+            'version' => '0.9.1.0-alpha1797975558',
+            'reference' => '30cba98dc3cd7f3a465a16a6087b27c0a6a77844',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-protect',
             'aliases' => array(),

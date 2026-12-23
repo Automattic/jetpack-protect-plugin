@@ -23,6 +23,9 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
 - Update package dependencies.
 
+### Fixed
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
+
 ## 8.1.0 - 2026-12-17
 ### Security
 - Firewall: Harden handling of automatic rules. [#56328]

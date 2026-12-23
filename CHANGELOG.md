@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
+- My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
 
 ## 8.1.0 - 2026-12-17
 ### Security

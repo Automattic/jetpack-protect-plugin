@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
+- Scan: Show an upgrade for results and settings on WordPress.com Personal and Premium plans. Daily scans continue on both plans.
 - Update package dependencies.
 
 ### Fixed

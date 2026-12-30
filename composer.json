@@ -20,7 +20,7 @@
 		"automattic/jetpack-protect": "^0.9.2-alpha",
 		"automattic/jetpack-protect-status": "^0.11.5",
 		"automattic/jetpack-status": "^7.1.5",
-		"automattic/jetpack-sync": "^5.9.4",
+		"automattic/jetpack-sync": "^5.9.5-alpha",
 		"automattic/jetpack-transport-helper": "^0.4.3-alpha",
 		"automattic/jetpack-waf": "^0.33.5-alpha"
 	},

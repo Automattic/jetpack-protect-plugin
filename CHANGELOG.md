@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Hide Scan results in My Jetpack and Site Health on sites where the Protect page offers only a Scan upgrade.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
+- Scan: Hide the Scan upgrade on WordPress.com sites that cannot buy a plan, such as staging sites.
 
 ## 8.1.0 - 2026-12-17
 ### Security

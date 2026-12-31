@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Format dashboard numbers, such as threat, plugin, and IP address counts, in the site language.
+- Hide Scan results in My Jetpack and Site Health on sites where the Protect page offers only a Scan upgrade.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
 
